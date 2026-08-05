@@ -75,7 +75,7 @@ mvn clean package
 java -jar target/babycare-appointment-1.0.0.jar
 ```
 
-The app starts on **http://localhost:8080**
+The app starts on **http://localhost:8089**
 
 ## 3. Use the app
 1. Open `http://localhost:8080` — landing page
